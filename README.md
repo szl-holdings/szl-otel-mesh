@@ -1,23 +1,11 @@
+> **Restored 2026-12-16 and consolidated.** The maintained copy of this repository now lives in [szl-holdings/szl-mesh → `otel-mesh/`](https://github.com/szl-holdings/szl-mesh/tree/main/otel-mesh) (consolidation PR: https://github.com/szl-holdings/szl-mesh/pull/175). This repository is kept, public, as the historical record; make new changes in szl-mesh.
+
 # szl-otel-mesh
 
-> **SUPERSEDED (archived repo — read this first).** This repository is
-> **GitHub-archived (read-only)**. The canonical-home declaration below —
-> "single canonical home of the UDS mesh per ADR-0001" — is **historical**: it
-> was accurate when written (2026-06-03/06-28), before this repo's scope
-> narrowed to Layer-5 OTel observability and the CRDT mesh-coordination work
-> moved to the active successor, **[`szl-mesh`](https://github.com/szl-holdings/szl-mesh)**.
-> `szl-mesh` is the active repo for ongoing mesh work; this repo remains the
-> archived, read-only home of the OTel span-schema history described below.
-> See the amendment note in [`CANONICAL.md`](CANONICAL.md).
 
 > **Renamed 2026-06-28:** This repository was renamed from `uds-mesh` to `szl-otel-mesh` for naming clarity — OTel observability scope vs. CRDT mesh coordination in [`szl-mesh`](https://github.com/szl-holdings/szl-mesh). GitHub redirects old URLs automatically; update any bookmarks.
 
 
-> **CANONICAL HOME.** This repository is the single canonical home of the UDS mesh
-> per **[ADR-0001](CANONICAL.md)** (ACCEPTED 2026-06-03). A non-canonical fold-copy at
-> `szl-holdings/uds-bundles/mesh/` has been demoted to a thin pointer back here; the
-> prior "absorbed into szl-fleet-overlay / ARCHIVED" claim was inaccurate and is corrected.
-> See [`CANONICAL.md`](CANONICAL.md).
 
 
 > **Trademark / non-affiliation notice.** SZL Holdings' use of "UDS" references Defense Unicorns' Unified Defense Stack (USPTO Serial 99831122). SZL Holdings is **not affiliated with Defense Unicorns**. SZL contributions to the UDS ecosystem are made through upstream PRs. Upstream **UDS Core** (AGPL-3.0) is used as a **deployment pattern / dependency only — it is not vendored or adopted into this repository**. See https://defenseunicorns.com/uds
@@ -143,4 +131,3 @@ Co-Authored-By: Perplexity Computer Agent <agent@perplexity.ai>
 *Canonical-home declaration — see [`CANONICAL.md`](CANONICAL.md) and ADR-0001.*
 
 Doctrine v11 — 749/14/163 — c7c0ba17 · Λ = Conjecture 1 (never a theorem) · SLSA L1 honest · L2 verified-provenance on roadmap · HONESTY OVER CHECKLIST
-
