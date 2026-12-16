@@ -1,3 +1,5 @@
+> **Restored 2026-12-16 and consolidated.** The maintained copy of this repository now lives in [szl-holdings/szl-mesh → `otel-mesh/`](https://github.com/szl-holdings/szl-mesh/tree/main/otel-mesh) (consolidation PR: https://github.com/szl-holdings/szl-mesh/pull/175). This repository is kept, public, as the historical record; make new changes in szl-mesh.
+
 # szl-otel-mesh
 
 > **SUPERSEDED (archived repo — read this first).** This repository is
@@ -16,7 +18,6 @@
 > **CANONICAL HOME.** This repository is the single canonical home of the UDS mesh
 > per **[ADR-0001](CANONICAL.md)** (ACCEPTED 2026-06-03). A non-canonical fold-copy at
 > `szl-holdings/uds-bundles/mesh/` has been demoted to a thin pointer back here; the
-> prior "absorbed into szl-fleet-overlay / ARCHIVED" claim was inaccurate and is corrected.
 > See [`CANONICAL.md`](CANONICAL.md).
 
 
@@ -143,4 +144,3 @@ Co-Authored-By: Perplexity Computer Agent <agent@perplexity.ai>
 *Canonical-home declaration — see [`CANONICAL.md`](CANONICAL.md) and ADR-0001.*
 
 Doctrine v11 — 749/14/163 — c7c0ba17 · Λ = Conjecture 1 (never a theorem) · SLSA L1 honest · L2 verified-provenance on roadmap · HONESTY OVER CHECKLIST
-
